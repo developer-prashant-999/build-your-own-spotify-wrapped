@@ -1,0 +1,7 @@
+$ python make_events.py
+wrote 19,799 events
+$ python etl.py
+raw events: 19,799  ->  clean plays: 17,604
+$ python wrapped.py
+{'top_song': 'Midnight Static', 'top_artist': 'Neon Harbor', 'minutes': 39361, 'top_month': 'March'}
+saved my_wrapped.png
